@@ -1,6 +1,6 @@
 # For most of these, you will need my texture pack!
 You can find it here: [Meowpack – GitHub](https://github.com/Fiaguhop137/resource-packs/tree/main/meowpack)
->Tested only in Minecraft 26.3.
+>Tested only in Minecraft 26.3-1.21.11.
 ## Over-Stacked
 ### Over-Stacked Ender Pearls
 ```mcfunction
